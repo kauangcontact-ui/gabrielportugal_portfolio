@@ -1,0 +1,114 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML */
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+  background: #1a1919;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* MENU */
+.menu {
+  position: fixed;
+  top: 0;
+
+  width: 100%;
+  height: 60px;
+
+  background: rgba(202, 202, 202, 0.55);
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+/* NAV */
+.menu nav {
+  display: flex;
+  align-items: center;
+}
+
+/* LINKS */
+.menu nav a {
+  color: #161515;
+  text-decoration: none;
+
+  margin: 0 12px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-transform: uppercase;
+
+  position: relative;
+}
+
+/* LINHA HOVER */
+.menu nav a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+
+  width: 0%;
+  height: 2px;
+
+  background: #fff;
+
+  transition: 0.3s;
+}
+
+.menu nav a:hover::after {
+  width: 100%;
+}
+
+/* COMPENSAÇÃO MENU FIXO */
+section {
+  scroll-margin-top: 60px;
+}
+
+/* IMAGENS */
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* RODAPÉ */
+.footer {
+  width: 100%;
+
+  padding: 20px 0;
+
+  text-align: center;
+
+  background: #cacaca;
+
+  color: #161515;
+
+  font-size: 16px;
+  font-weight: 400;
+}
